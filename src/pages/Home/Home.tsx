@@ -1,6 +1,7 @@
 import Hero from "./sections/Hero/Hero";
 import Capabilities from "./sections/Capabilities/Capabilities";
 import Approach from "./sections/Approach/Approach";
+import Industries from "./sections/Industries/Industries";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <Capabilities />
       <Approach />
+      <Industries />
     </main>
   );
 }

@@ -57,7 +57,7 @@
 }
 
 .hero-heading {
-  font-size: var(--font-size-narrative);
+  font-size: 40px;
   font-weight: var(--font-weight-medium);
 
   letter-spacing: var(--letter-spacing-heading);
@@ -69,7 +69,7 @@
 .hero-description {
   max-width: 1000px;
 
-  font-size: var(--font-size-heading);
+  font-size: 22px;
   font-weight: var(--font-weight-regular);
 
   letter-spacing: normal;

@@ -9,7 +9,17 @@ export default function App() {
         <div className="identity-preview__sample">
           <Wordmark size="hero" />
 
-          <p className="identity-preview__caption">Hero wordmark</p>
+          <div className="hero-introduction">
+            <h1 className="hero-heading">
+              technology consultancy and engineering.
+            </h1>
+
+            <p className="hero-description">
+              We work with organisations across industries to understand
+              business challenges, define technology strategies and engineer
+              solutions from concept through implementation.
+            </p>
+          </div>
         </div>
 
         <div className="identity-preview__sample">

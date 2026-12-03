@@ -40,3 +40,40 @@
 
   text-align: center;
 }
+
+/* Corporate introduction */
+
+.hero-introduction {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 24px;
+
+  width: 100%;
+  max-width: 1200px;
+
+  text-align: center;
+}
+
+.hero-heading {
+  font-size: var(--font-size-narrative);
+  font-weight: var(--font-weight-medium);
+
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: 1.2;
+
+  color: var(--color-primary);
+}
+
+.hero-description {
+  max-width: 1000px;
+
+  font-size: var(--font-size-heading);
+  font-weight: var(--font-weight-regular);
+
+  letter-spacing: normal;
+  line-height: 1.4;
+
+  color: var(--color-primary);
+}

@@ -1,107 +1,25 @@
 .wordmark {
-  --dot-size: 0.14em;
-  --dot-gap: 0.055em;
-
-  --period-size: 0.107em;
-  --period-gap: 0.071em;
-
   display: inline-block;
 
   font-family: var(--font-family);
-  font-weight: var(--font-weight-medium);
+  font-weight: 500;
 
-  letter-spacing: var(--letter-spacing-wordmark);
+  letter-spacing: -0.035em;
   line-height: 1.2;
 
-  color: var(--color-primary);
+  color: #1d1d1f;
 
   white-space: nowrap;
 }
 
 .wordmark--hero {
-  font-size: var(--font-size-wordmark);
+  font-size: 80px;
 }
 
 .wordmark--navigation {
   font-size: 28px;
 }
 
-.wordmark__letters {
-  display: inline-block;
-}
-
-/* Native lowercase i stem */
-
-.wordmark__i {
-  display: inline-grid;
-
-  grid-template-areas: "glyph";
-  grid-template-columns: auto;
-
-  align-items: baseline;
-
-  vertical-align: baseline;
-
-  letter-spacing: 0;
-
-  margin-inline-end: var(--letter-spacing-wordmark);
-}
-
-.wordmark__i-glyph {
-  grid-area: glyph;
-
-  font: inherit;
-  line-height: inherit;
-}
-
-/* Anchor the dot relative to the lowercase baseline */
-
-.wordmark__i-anchor {
-  grid-area: glyph;
-
-  position: relative;
-
-  align-self: baseline;
-  justify-self: stretch;
-
-  height: 1ex;
-
-  pointer-events: none;
-}
-
-/* Circular dot */
-
-.wordmark__i-anchor::after {
-  content: "";
-
-  position: absolute;
-
-  bottom: calc(100% + var(--dot-gap));
-  left: 50%;
-
-  width: var(--dot-size);
-  height: var(--dot-size);
-
-  transform: translateX(-50%);
-
-  border-radius: 50%;
-
-  background: currentColor;
-}
-
-/* Circular trailing period */
-
-.wordmark__period {
-  display: inline-block;
-
-  width: var(--period-size);
-  height: var(--period-size);
-
-  margin-left: var(--period-gap);
-
-  vertical-align: baseline;
-
-  border-radius: 50%;
-
-  background: currentColor;
+.wordmark--hero .wordmark__period {
+  font-size: 0.9em;
 }

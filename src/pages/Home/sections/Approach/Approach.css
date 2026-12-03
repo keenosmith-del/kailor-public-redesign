@@ -1,0 +1,335 @@
+/* Approach section */
+
+.approach {
+  --approach-cycle: 12s;
+
+  width: 100%;
+
+  padding: 96px 11% 112px 18%;
+
+  background: var(--color-surface);
+}
+
+/* Section introduction */
+
+.approach-introduction {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 24px;
+}
+
+.approach-heading {
+  font-size: 40px;
+  font-weight: var(--font-weight-medium);
+
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: 1.2;
+
+  color: var(--color-primary);
+}
+
+.approach-description {
+  max-width: 1000px;
+
+  font-size: 22px;
+  font-weight: var(--font-weight-regular);
+
+  letter-spacing: normal;
+  line-height: 1.4;
+
+  color: var(--color-primary);
+}
+
+/* Engagement process */
+
+.approach-process {
+  position: relative;
+
+  width: 100%;
+
+  margin-top: 64px;
+}
+
+.approach-stages {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  width: 100%;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.approach-stage {
+  position: relative;
+
+  padding-right: 28px;
+}
+
+.approach-stage:last-child {
+  padding-right: 0;
+}
+
+/* Stage numbers */
+
+.approach-stage-number {
+  display: block;
+
+  font-size: 14px;
+  font-weight: var(--font-weight-medium);
+
+  line-height: 20px;
+
+  color: var(--color-secondary);
+}
+
+/* Connecting track */
+
+.approach-track {
+  position: absolute;
+
+  top: 36px;
+  left: 4px;
+  right: 0;
+
+  height: 1px;
+
+  background: #d2d2d7;
+}
+
+/* Animated progression */
+
+.approach-progress {
+  position: absolute;
+
+  top: 36px;
+  left: 4px;
+
+  width: 75%;
+  height: 1px;
+
+  background: var(--color-primary);
+
+  transform: scaleX(0);
+  transform-origin: left center;
+
+  animation: approach-progress var(--approach-cycle) linear infinite;
+}
+
+/* Stage indicators */
+
+.approach-stage-node {
+  --stage-delay: 0s;
+
+  position: absolute;
+
+  top: 32px;
+  left: 0;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: var(--color-secondary);
+
+  animation: approach-node var(--approach-cycle) var(--ease-smooth)
+    var(--stage-delay) infinite;
+}
+
+.approach-stage:nth-child(1) .approach-stage-node {
+  --stage-delay: 0s;
+}
+
+.approach-stage:nth-child(2) .approach-stage-node {
+  --stage-delay: -9s;
+}
+
+.approach-stage:nth-child(3) .approach-stage-node {
+  --stage-delay: -6s;
+}
+
+.approach-stage:nth-child(4) .approach-stage-node {
+  --stage-delay: -3s;
+}
+
+/* Stage typography */
+
+.approach-stage-title {
+  margin-top: 42px;
+
+  font-size: 28px;
+  font-weight: var(--font-weight-medium);
+
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: 1.2;
+
+  color: var(--color-primary);
+}
+
+.approach-stage-description {
+  margin-top: 16px;
+
+  font-size: 17px;
+  font-weight: var(--font-weight-regular);
+
+  letter-spacing: normal;
+  line-height: 1.5;
+
+  color: #515154;
+}
+
+/* Continuous progression animation */
+
+@keyframes approach-progress {
+  0%,
+  8% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+
+  25% {
+    transform: scaleX(0.333333);
+    opacity: 1;
+  }
+
+  33% {
+    transform: scaleX(0.333333);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scaleX(0.666667);
+    opacity: 1;
+  }
+
+  58% {
+    transform: scaleX(0.666667);
+    opacity: 1;
+  }
+
+  75%,
+  92% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+
+  99% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+}
+
+/* Sequential stage activation */
+
+@keyframes approach-node {
+  0%,
+  19% {
+    background: var(--color-primary);
+    box-shadow: 0 0 0 4px rgb(29 29 31 / 8%);
+  }
+
+  25%,
+  94% {
+    background: var(--color-secondary);
+    box-shadow: 0 0 0 0 transparent;
+  }
+
+  100% {
+    background: var(--color-primary);
+    box-shadow: 0 0 0 4px rgb(29 29 31 / 8%);
+  }
+}
+
+/* Pause while reading */
+
+.approach-process:hover .approach-progress,
+.approach-process:hover .approach-stage-node,
+.approach-process:focus-within .approach-progress,
+.approach-process:focus-within .approach-stage-node {
+  animation-play-state: paused;
+}
+
+.approach-stages:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 12px;
+}
+
+/* Responsive composition */
+
+@media (max-width: 1200px) {
+  .approach-stage {
+    padding-right: 20px;
+  }
+
+  .approach-stage-title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .approach-stages {
+    grid-template-columns: 1fr;
+
+    gap: 40px;
+  }
+
+  .approach-track,
+  .approach-progress {
+    display: none;
+  }
+
+  .approach-stage {
+    padding-right: 0;
+    padding-left: 28px;
+  }
+
+  .approach-stage-node {
+    top: 6px;
+  }
+
+  .approach-stage-title {
+    margin-top: 12px;
+  }
+
+  .approach-stage-description {
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .approach {
+    padding: 64px 8%;
+  }
+
+  .approach-process {
+    margin-top: 48px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-progress {
+    animation: none;
+
+    transform: scaleX(1);
+    opacity: 1;
+  }
+
+  .approach-stage-node {
+    animation: none;
+
+    background: var(--color-primary);
+    box-shadow: none;
+  }
+}

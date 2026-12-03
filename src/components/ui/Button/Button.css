@@ -63,3 +63,22 @@
     transition: none;
   }
 }
+
+/* Inverse button for dark sections */
+
+.button--inverse {
+  padding-inline: 24px;
+
+  color: var(--color-primary);
+  background: var(--color-surface);
+}
+
+.button--inverse:hover {
+  color: var(--color-black);
+  background: var(--color-white);
+}
+
+.button--inverse:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 4px;
+}

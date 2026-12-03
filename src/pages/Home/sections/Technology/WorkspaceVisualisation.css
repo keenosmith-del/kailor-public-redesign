@@ -1,0 +1,201 @@
+/* Workspace visualisation */
+
+.workspace-visualisation {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+
+  user-select: none;
+}
+
+.workspace-visualisation__svg {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  font-family: var(--font-family);
+
+  overflow: hidden;
+}
+
+/* Technical reference grid */
+
+.workspace-grid-point {
+  fill: #747479;
+
+  opacity: 0.28;
+}
+
+/* Workspace interfaces */
+
+.workspace-panel {
+  stroke-width: 1px;
+}
+
+.workspace-panel--chat {
+  fill: #242426;
+
+  stroke: #77777c;
+}
+
+.workspace-panel--analysis {
+  fill: #28282b;
+
+  stroke: #77777c;
+}
+
+.workspace-panel--proposal {
+  fill: #303033;
+
+  stroke: #a1a1a6;
+}
+
+.workspace-panel--delivery {
+  fill: #38383b;
+
+  stroke: #b9b9c0;
+}
+
+/* Interface typography */
+
+.workspace-label {
+  font-size: 11px;
+  font-weight: var(--font-weight-regular);
+
+  fill: #a1a1a6;
+}
+
+.workspace-panel-title {
+  font-size: 15px;
+  font-weight: var(--font-weight-medium);
+
+  letter-spacing: -0.015em;
+
+  fill: var(--color-surface);
+}
+
+.workspace-body-text {
+  font-size: 12px;
+  font-weight: var(--font-weight-regular);
+
+  fill: #e8e8ed;
+}
+
+.workspace-small-text {
+  font-size: 10px;
+  font-weight: var(--font-weight-regular);
+
+  fill: #b9b9c0;
+}
+
+/* Interface separators */
+
+.workspace-divider {
+  fill: none;
+
+  stroke: #414145;
+  stroke-width: 1px;
+}
+
+/* Conversation */
+
+.workspace-message {
+  fill: #38383b;
+}
+
+.workspace-input {
+  fill: none;
+
+  stroke: #626267;
+  stroke-width: 1px;
+}
+
+.workspace-response-indicator {
+  fill: var(--color-surface);
+}
+
+.workspace-response-text {
+  font-size: 11px;
+  font-weight: var(--font-weight-regular);
+
+  fill: #d2d2d7;
+}
+
+/* Technical analysis */
+
+.workspace-requirement-marker {
+  fill: none;
+
+  stroke: #b9b9c0;
+  stroke-width: 1px;
+}
+
+/* Live interface connections */
+
+.workspace-connection-track {
+  fill: none;
+
+  stroke: #77777c;
+  stroke-width: 1px;
+
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.workspace-connection-signal {
+  fill: none;
+
+  stroke: var(--color-white);
+  stroke-width: 1.8px;
+
+  stroke-dasharray: 5 95;
+  stroke-linecap: round;
+}
+
+/* Technical solution architecture */
+
+.workspace-architecture-node {
+  fill: #38383b;
+
+  stroke: #a1a1a6;
+  stroke-width: 1px;
+}
+
+.workspace-architecture-links {
+  fill: none;
+
+  stroke: #b9b9c0;
+  stroke-width: 1px;
+  stroke-linecap: round;
+}
+
+.workspace-architecture-icon {
+  fill: none;
+
+  stroke: #d2d2d7;
+  stroke-width: 1.2px;
+
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.workspace-architecture-core {
+  fill: var(--color-surface);
+
+  stroke: none;
+}
+
+.workspace-architecture-label {
+  font-size: 9px;
+  font-weight: var(--font-weight-regular);
+
+  fill: #b9b9c0;
+}
+
+/* Delivery status */
+
+.workspace-status-indicator {
+  fill: var(--color-white);
+}

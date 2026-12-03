@@ -3,7 +3,7 @@ import type { ComponentPropsWithoutRef } from "react";
 import "./Button.css";
 
 type ButtonProps = {
-  variant?: "primary" | "secondary";
+  variant?: "primary" | "secondary" | "inverse";
 } & (
   | (ComponentPropsWithoutRef<"a"> & {
       href: string;

@@ -1,0 +1,133 @@
+/* Technology section */
+
+.technology {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.2fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 64px;
+
+  width: 100%;
+
+  padding: 112px 8% 112px 5%;
+
+  background: var(--color-primary);
+}
+
+/* Right-hand corporate content */
+
+.technology-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 40px;
+
+  min-width: 0;
+}
+
+/* Section introduction */
+
+.technology-introduction {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 24px;
+}
+
+.technology-heading {
+  font-size: 40px;
+  font-weight: var(--font-weight-medium);
+
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: 1.2;
+
+  color: var(--color-surface);
+}
+
+.technology-description {
+  font-size: 22px;
+  font-weight: var(--font-weight-regular);
+
+  letter-spacing: normal;
+  line-height: 1.4;
+
+  color: #d2d2d7;
+}
+
+/* Workspace product introduction */
+
+.technology-product {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 16px;
+}
+
+.technology-product-heading {
+  font-size: 32px;
+  font-weight: var(--font-weight-medium);
+
+  letter-spacing: var(--letter-spacing-narrative);
+  line-height: 1.2;
+
+  color: var(--color-surface);
+}
+
+.technology-product-description {
+  font-size: 17px;
+  font-weight: var(--font-weight-regular);
+
+  letter-spacing: normal;
+  line-height: 1.5;
+
+  color: #d2d2d7;
+}
+
+/* Product call to action */
+
+.technology-cta {
+  margin-top: 16px;
+}
+
+/* Responsive composition */
+
+@media (max-width: 1200px) {
+  .technology {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .technology {
+    grid-template-columns: 1fr;
+
+    gap: 48px;
+
+    padding: 80px 8%;
+  }
+
+  .technology .workspace-visualisation {
+    max-width: 720px;
+
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .technology {
+    gap: 40px;
+
+    padding: 64px 8%;
+  }
+
+  .technology-content {
+    gap: 32px;
+  }
+}

@@ -1,4 +1,5 @@
 import Wordmark from "../../../../components/brand/Wordmark";
+import Button from "../../../../components/ui/Button/Button";
 
 import "./Hero.css";
 
@@ -18,6 +19,16 @@ export default function Hero() {
             challenges, define technology strategies and engineer solutions from
             concept through implementation.
           </p>
+        </div>
+
+        <div className="hero-actions">
+          <Button variant="primary" href="/capabilities">
+            explore capabilities
+          </Button>
+
+          <Button variant="secondary" href="/contact">
+            discuss a project
+          </Button>
         </div>
       </div>
     </section>

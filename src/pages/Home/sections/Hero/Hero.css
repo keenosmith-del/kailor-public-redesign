@@ -56,3 +56,15 @@
 
   color: var(--color-primary);
 }
+
+/* Hero calls to action */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 28px;
+
+  margin-top: 8px;
+}

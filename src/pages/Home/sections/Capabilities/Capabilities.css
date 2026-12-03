@@ -106,12 +106,12 @@
 /* Continuous capability highlight */
 
 .capability-title {
-  animation: capability-title-highlight 15s var(--ease-smooth)
+  animation: capability-title-highlight 9s var(--ease-smooth)
     var(--capability-delay) infinite;
 }
 
 .capability-description {
-  animation: capability-description-highlight 15s var(--ease-smooth)
+  animation: capability-description-highlight 9s var(--ease-smooth)
     var(--capability-delay) infinite;
 }
 
@@ -122,18 +122,10 @@
 }
 
 .capability-item:nth-child(2) {
-  --capability-delay: -12s;
-}
-
-.capability-item:nth-child(3) {
-  --capability-delay: -9s;
-}
-
-.capability-item:nth-child(4) {
   --capability-delay: -6s;
 }
 
-.capability-item:nth-child(5) {
+.capability-item:nth-child(3) {
   --capability-delay: -3s;
 }
 
@@ -141,12 +133,12 @@
 
 @keyframes capability-title-highlight {
   0%,
-  15.6667% {
+  26.1111% {
     color: var(--color-primary);
   }
 
-  20%,
-  95.6667% {
+  33.3333%,
+  92.7778% {
     color: var(--color-secondary);
   }
 
@@ -159,12 +151,12 @@
 
 @keyframes capability-description-highlight {
   0%,
-  15.6667% {
+  26.1111% {
     color: #515154;
   }
 
-  20%,
-  95.6667% {
+  33.3333%,
+  92.7778% {
     color: #747479;
   }
 

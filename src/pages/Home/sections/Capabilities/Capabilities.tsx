@@ -6,27 +6,17 @@ const capabilities = [
   {
     title: "Technology strategy and advisory",
     description:
-      "Technology assessment, architecture, requirements discovery and strategic planning.",
+      "Technology assessment, systems architecture, requirements discovery and strategic planning.",
   },
   {
-    title: "Software engineering",
+    title: "Software engineering and integration",
     description:
-      "Design and development of custom applications, platforms and enterprise software.",
+      "Design, development and integration of custom software, enterprise systems and digital infrastructure.",
   },
   {
     title: "Artificial intelligence and automation",
     description:
       "Applied AI, intelligent systems, agentic applications and business process automation.",
-  },
-  {
-    title: "Enterprise systems and integration",
-    description:
-      "Connecting applications, data, infrastructure and business-critical systems.",
-  },
-  {
-    title: "Cloud and digital infrastructure",
-    description:
-      "Cloud architecture, deployment, infrastructure engineering and operational reliability.",
   },
 ];
 

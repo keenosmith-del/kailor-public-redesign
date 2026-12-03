@@ -1,5 +1,7 @@
 import "./Capabilities.css";
 
+import Button from "../../../../components/ui/Button/Button";
+
 const capabilities = [
   {
     title: "Technology strategy and advisory",
@@ -45,6 +47,14 @@ export default function Capabilities() {
           develop, integrate and improve the technology that organisations
           depend on.
         </p>
+
+        <Button
+          variant="primary"
+          href="/capabilities"
+          className="capabilities-cta"
+        >
+          view all
+        </Button>
       </div>
 
       <ul

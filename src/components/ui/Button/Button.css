@@ -34,3 +34,32 @@
   color: var(--color-primary);
   background: transparent;
 }
+
+/* Button transitions */
+
+.button {
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+/* Primary button hover */
+
+.button--primary:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* Secondary button hover */
+
+.button--secondary:hover {
+  color: var(--color-black);
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

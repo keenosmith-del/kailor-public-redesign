@@ -1,0 +1,15 @@
+.streamed-text {
+  display: grid;
+}
+
+.streamed-text__reserve,
+.streamed-text__visible {
+  grid-area: 1 / 1;
+}
+
+.streamed-text__reserve {
+  opacity: 0;
+
+  pointer-events: none;
+  user-select: none;
+}
